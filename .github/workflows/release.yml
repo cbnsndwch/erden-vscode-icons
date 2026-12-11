@@ -14,6 +14,8 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      # lets `vsce publish --oidc` use Marketplace trusted publishing
+      id-token: write
     steps:
       - name: Checkout Repo
         uses: actions/checkout@v4
@@ -39,4 +41,3 @@ jobs:
           publish: pnpm run release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          VSCE_PAT: ${{ secrets.VSCE_PAT }}

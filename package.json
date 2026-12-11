@@ -32,13 +32,13 @@
         "test": "vitest run",
         "test:vscode": "node ./test/index.mjs",
         "package": "vsce package --no-dependencies",
-        "release": "vsce publish --no-dependencies"
+        "release": "vsce publish --no-dependencies --oidc"
     },
     "devDependencies": {
         "@changesets/changelog-github": "^0.5.2",
         "@changesets/cli": "^2.29.8",
         "@vscode/test-electron": "^2.5.2",
-        "@vscode/vsce": "^3.7.1",
+        "@vscode/vsce": "^4.1.1",
         "vitest": "^4.0.15"
     },
     "publisher": "cbnsndwch",
