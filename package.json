@@ -1,7 +1,7 @@
 {
     "name": "erden-vscode-icons",
     "description": "Erden icons for the vscode-icons theme: the .erden folder, erden.config.*, erden.lock, and .erdenignore",
-    "version": "0.0.0",
+    "version": "0.1.0",
     "license": "SEE LICENSE IN LICENSE.md",
     "type": "module",
     "author": {
