@@ -1,5 +1,11 @@
 # Change Log
 
+## 0.1.1
+
+### Patch Changes
+
+- [`9aec215`](https://github.com/cbnsndwch/erden-vscode-icons/commit/9aec215c2d7249ca19c1625c191b1572c9c29e7e) Thanks [@cbnsndwch](https://github.com/cbnsndwch)! - Show the config icon for `erden.config.jsonc` too.
+
 ## 0.1.0
 
 ### Minor Changes
