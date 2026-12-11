@@ -33,7 +33,7 @@
         "test": "vitest run",
         "test:vscode": "node ./test/index.mjs",
         "package": "vsce package --no-dependencies",
-        "release": "vsce publish --no-dependencies --oidc"
+        "release": "vsce publish --no-dependencies --oidc --skip-duplicate"
     },
     "devDependencies": {
         "@changesets/changelog-github": "^0.5.2",
