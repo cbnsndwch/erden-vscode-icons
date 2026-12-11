@@ -1,0 +1,10 @@
+.vscode/
+.vscode-test/
+test/
+.changeset/**
+.github/**
+.gitignore
+pnpm-lock.yaml
+pnpm-workspace.yaml
+
+**/*.map

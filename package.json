@@ -1,0 +1,83 @@
+{
+    "name": "erden-vscode-icons",
+    "description": "Erden icons for the vscode-icons theme: the .erden folder, erden.config.*, erden.lock, and .erdenignore",
+    "version": "0.0.0",
+    "type": "module",
+    "author": {
+        "name": "cbnsndwch LLC",
+        "url": "https://www.cbnsndwch.io"
+    },
+    "repository": {
+        "url": "https://github.com/cbnsndwch/erden-vscode-icons.git"
+    },
+    "bugs": {
+        "url": "https://github.com/cbnsndwch/erden-vscode-icons/issues"
+    },
+    "homepage": "https://github.com/cbnsndwch/erden-vscode-icons",
+    "engines": {
+        "vscode": "^1.104.0"
+    },
+    "categories": [
+        "Themes",
+        "Other"
+    ],
+    "keywords": [
+        "erden",
+        "ontology",
+        "icons",
+        "vscode-icons",
+        "file icons"
+    ],
+    "scripts": {
+        "test": "vitest run",
+        "test:vscode": "node ./test/index.mjs",
+        "package": "vsce package --no-dependencies",
+        "release": "vsce publish --no-dependencies"
+    },
+    "devDependencies": {
+        "@changesets/changelog-github": "^0.5.2",
+        "@changesets/cli": "^2.29.8",
+        "@vscode/test-electron": "^2.5.2",
+        "@vscode/vsce": "^3.7.1",
+        "vitest": "^4.0.15"
+    },
+    "publisher": "cbnsndwch",
+    "icon": "assets/icon.png",
+    "displayName": "Erden Icons for vscode-icons",
+    "galleryBanner": {
+        "color": "#0D3027",
+        "theme": "dark"
+    },
+    "extensionKind": [
+        "ui"
+    ],
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "erdenIcons.install",
+                "title": "Install or Repair Icons",
+                "category": "Erden Icons"
+            },
+            {
+                "command": "erdenIcons.remove",
+                "title": "Remove Icons",
+                "category": "Erden Icons"
+            }
+        ],
+        "configuration": {
+            "title": "Erden Icons",
+            "properties": {
+                "erdenIcons.autoInstall": {
+                    "type": "boolean",
+                    "default": true,
+                    "scope": "application",
+                    "description": "Keep the Erden icons and their vscode-icons associations installed automatically. Turn this off to manage them only with the Erden Icons commands."
+                }
+            }
+        }
+    }
+}
