@@ -62,6 +62,7 @@ async function iconsAreInstalled() {
     assert.equal(manifest.light.folderNames['.erden'], '_fd_light_erden');
     assert.equal(manifest.light.folderNamesExpanded['.erden'], '_fd_light_erden_open');
     assert.equal(manifest.fileNames['erden.config.json'], '_f_erdenconfig');
+    assert.equal(manifest.fileNames['erden.config.jsonc'], '_f_erdenconfig');
     assert.equal(manifest.fileNames['erden.lock'], '_f_erdenlock');
     assert.equal(manifest.fileNames['.erdenignore'], '_f_erdenignore');
     assert.equal(manifest.fileExtensions.erdenpkg, '_f_erden');

@@ -4,13 +4,13 @@ This VS Code extension adds [Erden](https://erden.sh) icons to the [vscode-icons
 
 ![Example](assets/example.png)
 
-| Icon                          | Shown for                                                                         |
-| ----------------------------- | --------------------------------------------------------------------------------- |
-| Erden folder (closed, opened) | `.erden`                                                                          |
-| Erden mark with a gear        | `erden.config.json`, `erden.config.yaml`, `erden.config.yml`, `erden.config.toml` |
-| Erden mark with a padlock     | `erden.lock`                                                                      |
-| Grayed Erden mark, struck out | `.erdenignore`                                                                    |
-| Erden mark                    | `*.erdenpkg`                                                                      |
+| Icon                          | Shown for                                                                                               |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Erden folder (closed, opened) | `.erden`                                                                                                |
+| Erden mark with a gear        | `erden.config.json`, `erden.config.jsonc`, `erden.config.yaml`, `erden.config.yml`, `erden.config.toml` |
+| Erden mark with a padlock     | `erden.lock`                                                                                            |
+| Grayed Erden mark, struck out | `.erdenignore`                                                                                          |
+| Erden mark                    | `*.erdenpkg`                                                                                            |
 
 ## Usage
 
