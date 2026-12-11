@@ -55,6 +55,16 @@ pnpm package       # builds the .vsix
 
 `pnpm test:vscode` uses a throwaway profile and needs a display. On headless Linux, run it as `xvfb-run -a pnpm test:vscode`. Set `VSCODE_EXECUTABLE` to use an installed VS Code instead of downloading one.
 
+## Releasing
+
+Changes are described with [changesets](https://github.com/changesets/changesets). On every push to `main`, the release workflow opens or updates a **Version Packages** pull request. Merging that pull request publishes the extension to the Visual Studio Marketplace.
+
+Publishing uses [Marketplace trusted publishing](https://github.com/microsoft/vscode-vsce#trusted-publishing): the workflow proves its identity with a GitHub OIDC token, so there is no access token to store or renew. The publisher needs a trusted publishing policy for this repository and the `release.yml` workflow.
+
 ## License
 
-This repository is licensed under the MIT License. See the [LICENSE.md](LICENSE.md) file for details.
+The code in this repository is licensed under the MIT License. See the [LICENSE.md](LICENSE.md) file for details.
+
+The Erden icons are licensed separately by Ingenio Ventures Inc. under CC BY 4.0. See [icons/LICENSE.md](icons/LICENSE.md).
+
+Erden, the Erden logo, and all related names, marks, and logos are trademarks of Ingenio Ventures Inc.
